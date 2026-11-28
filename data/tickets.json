@@ -1,41 +1,7 @@
 {
-  "updated_at": "2026-11-28 00:45 UTC",
+  "updated_at": "2026-11-28 14:38 UTC",
   "days_ahead": 10,
   "tickets": [
-    {
-      "show": "Chicago",
-      "city": "nyc",
-      "venue": "Ambassador Theatre",
-      "date": "2026-11-27",
-      "time": "20:00",
-      "price": null,
-      "price_display": "Check live price",
-      "lowest_page_price": null,
-      "highest_page_price": null,
-      "prices_found_on_page": 0,
-      "sort_price": 999999,
-      "section": "Best Available",
-      "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/chicago-new-york-new-york-11-27-2026/event/Z1r9uZruZqGZ17J_r_",
-      "image": "https://s1.ticketm.net/dam/a/ff9/5e9369f8-04d5-4a67-a77c-f850943fcff9_SOURCE"
-    },
-    {
-      "show": "Chicago - The Musical",
-      "city": "nyc",
-      "venue": "Ambassador Theatre-NY",
-      "date": "2026-11-27",
-      "time": "20:00",
-      "price": null,
-      "price_display": "Check live price",
-      "lowest_page_price": null,
-      "highest_page_price": null,
-      "prices_found_on_page": 0,
-      "sort_price": 999999,
-      "section": "Best Available",
-      "source": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7037w",
-      "image": "https://s1.ticketm.net/dam/a/ff9/5e9369f8-04d5-4a67-a77c-f850943fcff9_SOURCE"
-    },
     {
       "show": "Hamilton (NY)",
       "city": "nyc",
