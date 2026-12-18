@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 16:59 UTC",
+  "updated_at": "2026-12-18 21:22 UTC",
   "days_ahead": 10,
   "tickets": [
     {
@@ -2636,6 +2636,57 @@
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7x4e6",
       "image": "https://s1.ticketm.net/dam/a/a9b/721f12a2-b8d6-46b2-92dd-c0b03f4ada9b_SOURCE"
+    },
+    {
+      "show": "The Lion King (New York, NY)",
+      "city": "nyc",
+      "venue": "Minskoff Theatre",
+      "date": "2026-12-28",
+      "time": "14:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/the-lion-king-new-york-ny-new-york-new-york-12-28-2026/event/Z1r9uZrrZbpZ1Ae7aPI",
+      "image": "https://s1.ticketm.net/dam/a/7ae/48ba24c8-7e1c-4830-bff1-ad8451b847ae_SOURCE"
+    },
+    {
+      "show": "The Lion King",
+      "city": "nyc",
+      "venue": "Minskoff Theatre",
+      "date": "2026-12-28",
+      "time": "14:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Z7d",
+      "image": "https://s1.ticketm.net/dam/a/7ae/48ba24c8-7e1c-4830-bff1-ad8451b847ae_SOURCE"
+    },
+    {
+      "show": "Aladdin",
+      "city": "nyc",
+      "venue": "New Amsterdam Theatre",
+      "date": "2026-12-28",
+      "time": "14:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/aladdin-new-york-new-york-12-28-2026/event/030064AEED8A47B7",
+      "image": "https://s1.ticketm.net/dam/a/819/0aecd0b6-4be2-40bf-af61-4ff07c110819_SOURCE"
     }
   ]
 }
