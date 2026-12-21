@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:40 UTC",
+  "updated_at": "2026-12-21 23:52 UTC",
   "days_ahead": 10,
   "tickets": [
     {
@@ -2516,6 +2516,57 @@
       "section": "Best Available",
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Eox",
+      "image": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_SOURCE"
+    },
+    {
+      "show": "Aladdin",
+      "city": "nyc",
+      "venue": "New Amsterdam Theatre",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/aladdin-new-york-new-york-12-31-2026/event/030064AEED8B47C2",
+      "image": "https://s1.ticketm.net/dam/a/819/0aecd0b6-4be2-40bf-af61-4ff07c110819_SOURCE"
+    },
+    {
+      "show": "Hamilton",
+      "city": "dc",
+      "venue": "The National Theatre",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-12-31-2026/event/Z1r9uZrrZCuZ1AvPMZ0",
+      "image": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_SOURCE"
+    },
+    {
+      "show": "Hamilton (Touring)",
+      "city": "dc",
+      "venue": "National Theatre-DC",
+      "date": "2026-12-31",
+      "time": "13:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Eo0",
       "image": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_SOURCE"
     }
   ]
