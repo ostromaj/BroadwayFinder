@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:16 UTC",
+  "updated_at": "2026-12-25 03:39 UTC",
   "days_ahead": 10,
   "tickets": [
     {
@@ -2517,6 +2517,74 @@
       "source": "Ticketmaster",
       "url": "https://www.ticketmaster.com/aladdin-new-york-new-york-01-03-2027/event/030064AEEDB447CE",
       "image": "https://s1.ticketm.net/dam/a/819/0aecd0b6-4be2-40bf-af61-4ff07c110819_SOURCE"
+    },
+    {
+      "show": "Chicago",
+      "city": "nyc",
+      "venue": "Ambassador Theatre",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/chicago-new-york-new-york-01-03-2027/event/Z1r9uZruZqGZ17J_-v",
+      "image": "https://s1.ticketm.net/dam/a/ff9/5e9369f8-04d5-4a67-a77c-f850943fcff9_SOURCE"
+    },
+    {
+      "show": "Chicago - The Musical",
+      "city": "nyc",
+      "venue": "Ambassador Theatre-NY",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70fq7",
+      "image": "https://s1.ticketm.net/dam/a/ff9/5e9369f8-04d5-4a67-a77c-f850943fcff9_SOURCE"
+    },
+    {
+      "show": "Hamilton",
+      "city": "dc",
+      "venue": "The National Theatre",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/hamilton-washington-district-of-columbia-01-03-2027/event/Z1r9uZrrZCuZ1AvPMZt",
+      "image": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_SOURCE"
+    },
+    {
+      "show": "Hamilton (Touring)",
+      "city": "dc",
+      "venue": "National Theatre-DC",
+      "date": "2027-01-03",
+      "time": "19:00",
+      "price": null,
+      "price_display": "Check live price",
+      "lowest_page_price": null,
+      "highest_page_price": null,
+      "prices_found_on_page": 0,
+      "sort_price": 999999,
+      "section": "Best Available",
+      "source": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Eok",
+      "image": "https://s1.ticketm.net/dam/a/d7a/6ffed4d3-61d3-44c3-8e63-cc776582fd7a_SOURCE"
     }
   ]
 }
